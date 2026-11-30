@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CheckedInn | Member Portal</title><link rel="stylesheet" href="styles.css"></head>
+<body><header><div class="brand">Checked<span>Inn</span></div><nav><a href="#dashboard">Dashboard</a><a href="#profile">My Profile</a><a href="#directory">Directory</a><a href="#organisations">Organisations</a><a href="#jobs">Jobs</a><a href="#events">Events</a><a href="#" id="logoutLink">Logout</a></nav></header>
+<main><section class="hero"><h1>Where Hospitality Professionals Connect</h1><p>Build your professional presence, discover organisations, explore jobs and stay connected with hospitality events.</p>
+<div id="loginPanel" class="card"><h2>Sign in to CheckedInn</h2><div id="emailStep"><label for="email">Email address</label><input id="email" type="email" autocomplete="email" placeholder="you@example.com"><button id="sendOtp">Send verification code</button></div><div id="otpStep" class="hidden"><label for="otp">Six-digit verification code</label><input id="otp" inputmode="numeric" maxlength="6" placeholder="000000"><button id="verifyOtp">Verify and continue</button><button class="secondary" id="backEmail">Change email</button></div><div id="authMessage" class="message"></div><p class="muted">By continuing, you agree to use CheckedInn responsibly and provide accurate professional information.</p></div>
+<div id="appPanel" class="hidden"><h2 id="welcome"></h2><p>Choose a section to get started.</p><div class="grid">
+<div class="card"><h3>My Profile</h3><p>Complete your hospitality profile.</p><a class="button" href="profile.html">Open profile</a></div>
+<div class="card"><h3>Professional Directory</h3><p>Find hospitality professionals.</p><a class="button" href="directory.html">Browse members</a></div>
+<div class="card"><h3>Organisations</h3><p>Explore or submit organisations.</p><a class="button" href="organisations.html">Explore</a></div>
+<div class="card"><h3>Jobs</h3><p>Discover hospitality opportunities.</p><a class="button" href="jobs.html">View jobs</a></div>
+<div class="card"><h3>Events</h3><p>Find industry events.</p><a class="button" href="events.html">View events</a></div>
+<div class="card" id="adminCard"><h3>Administration</h3><p>Review submissions and manage approvals.</p><a class="button" href="admin.html">Admin dashboard</a></div>
+</div></div></section></main><script src="config.js"></script><script src="common.js"></script><script src="index.js"></script></body></html>
