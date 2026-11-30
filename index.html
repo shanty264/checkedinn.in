@@ -118,17 +118,22 @@
         <p>CheckedInn is preparing to open its doors. Leave your details to express interest in early access and launch updates.</p>
         <div class="join-points"><span>✓ Built around hospitality</span><span>✓ Made for meaningful connections</span><span>✓ Designed for industry growth</span></div>
       </div>
-      <form class="join-form" id="interestForm">
+      <form class="join-form" id="interestForm" method="post" target="checkedinnSubmitFrame" novalidate>
         <h3>Get launch updates</h3>
         <p>Tell us a little about yourself.</p>
-        <label for="name">Full name</label><input id="name" name="name" type="text" placeholder="Your name" required>
-        <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" required>
+        <label for="name">Full name</label><input id="name" name="name" type="text" placeholder="Your name" autocomplete="name" maxlength="100" required>
+        <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="you@example.com" autocomplete="email" maxlength="160" required>
+        <label for="mobile">Mobile number</label><input id="mobile" name="mobile" type="tel" placeholder="Your mobile number" autocomplete="tel" inputmode="tel" maxlength="20" required>
         <label for="role">I am a</label>
         <select id="role" name="role" required><option value="">Select your role</option><option>Hospitality professional</option><option>Hotel / resort / restaurant owner</option><option>Employer / recruiter</option><option>Student / educator</option><option>Hospitality technology provider</option><option>Other</option></select>
-        <button class="button button-primary form-button" type="submit">Express my interest <span>→</span></button>
-        <small class="form-note">This preview form opens your email app. Connect a form service or backend before launch to collect submissions automatically.</small>
-        <div class="form-message" id="formMessage" role="status"></div>
+        <label class="consent-label"><input type="checkbox" id="consent" name="consent" value="yes" required> I agree to be contacted by CheckedInn about early access and launch updates.</label>
+        <div class="honeypot" aria-hidden="true"><label for="website">Leave this field empty</label><input id="website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+        <input type="hidden" id="requestId" name="requestId" value="">
+        <button class="button button-primary form-button" id="submitButton" type="submit">Express my interest <span>→</span></button>
+        <small class="form-note">Your details will be used only to manage your CheckedInn early-access request. Please see our privacy notice.</small>
+        <div class="form-message" id="formMessage" role="status" aria-live="polite"></div>
       </form>
+      <iframe name="checkedinnSubmitFrame" id="checkedinnSubmitFrame" title="Registration submission" class="submission-frame"></iframe>
     </section>
   </main>
 
