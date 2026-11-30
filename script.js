@@ -1,5 +1,5 @@
 // CheckedInn early-access form. Paste your deployed Apps Script URL below.
-const GOOGLE_SCRIPT_URL = "PASTE_YOUR_GOOGLE_APPS_SCRIPT_WEB_APP_URL_HERE";
+const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwTx3jEBk-zeE5VxsSTeBu-y6oSqPxXXHkbqyEujF2q8VKvtYrLCt8pW3MPpevAE4Ir/exec";
 
 const menuButton = document.querySelector('.menu-toggle');
 const navLinks = document.querySelector('.nav-links');
