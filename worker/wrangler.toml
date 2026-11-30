@@ -1,0 +1,16 @@
+name = "checkedinn-api"
+main = "src/index.js"
+compatibility_date = "2026-11-30"
+
+[vars]
+GOOGLE_SHEET_ID = "1cYb7Cc_fqXGJObltWyS3RSzD6zo3zh0TuCciRFUVTJ0"
+EMAIL_FROM = "CheckedInn <noreply@your-verified-domain.in>"
+APP_ORIGIN = "https://app.checkedinn.in"
+
+[[kv_namespaces]]
+binding = "CHECKEDINN_AUTH"
+id = "c187ec12071645c9a42361fb9d2ab2c8"
+
+[[kv_namespaces]]
+binding = "CHECKEDINN_CACHE"
+id = "8b3368c34bf9495683aa85c6b90a44f0"
